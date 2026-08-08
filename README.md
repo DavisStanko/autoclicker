@@ -83,7 +83,9 @@ Each mode runs a click loop. The loop runs on a set delay, based on the clicks-p
 
 ## Notes
 
-On Linux, mouse and keyboard control may need extra permission. Run the program with `sudo`, or add your user to the `input` group.
+The program works on Windows, Mac, and Linux.
+
+On Linux only, mouse and keyboard control may need extra permission. Run the program with `sudo`, or add your user to the `input` group. Windows and Mac do not need this step.
 
 ## License
 
