@@ -4,7 +4,7 @@ AutoClicker is a Python program. It clicks the mouse for you. It has a dark-them
 
 ![AutoClicker screenshot](autoclicker.png)
 
-## What the program does
+## About
 
 AutoClicker has three modes:
 
@@ -14,7 +14,7 @@ AutoClicker has three modes:
 
 Each mode lets you set the click speed. Some modes let you set a start delay.
 
-## How to use it
+## Usage
 
 ### Setup
 
@@ -71,7 +71,7 @@ python autoclicker.py
 2. Click "Enable Normal Mode."
 3. Hold the left mouse button (M1). Clicking starts after the delay.
 
-## How it works
+## Technical Details
 
 AutoClicker uses the `pynput` library. This library controls mouse clicks and reads keyboard input. The interface uses `ttkbootstrap`. This library adds the dark theme to the standard Python GUI toolkit.
 
