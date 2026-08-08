@@ -1,86 +1,90 @@
-# ⚡ AutoClicker
+# AutoClicker
 
-A feature-rich Python autoclicker with a modern dark-themed GUI and multiple clicking modes.
+AutoClicker is a Python program. It clicks the mouse for you. It has a dark-themed window. It has three click modes.
 
-![Python](https://img.shields.io/badge/Python-3.8+-blue?logo=python)
-![License](https://img.shields.io/badge/License-GPLv3-blue)
+## What the program does
 
-## Features
+AutoClicker has three modes:
 
-### 🎯 Autoclick Mode
-- **Start Delay**: Set a delay before clicking begins
-- **Clicks per Second**: Configure clicking speed
-- **Hotkey Control**: Start/Stop with a customizable hotkey (default: F6)
+- **Autoclick Mode**: The program clicks at a set speed. A hotkey starts and stops the clicks.
+- **Keybind Mode**: The program clicks while you hold a set key.
+- **Normal Mode**: The program clicks while you hold the left mouse button (M1).
 
-### ⌨️ Keybind Mode
-- **Hold to Click**: Clicks continuously while holding a specified key
-- **Clicks per Second**: Configure clicking speed
-- **Customizable Hotkey**: Choose which key triggers clicking (default: F7)
+Each mode lets you set the click speed. Some modes let you set a start delay.
 
-### 🖱️ Normal Mode
-- **M1 Hold**: Clicks while holding the left mouse button
-- **Start Delay**: Delay before rapid clicking begins after M1 is pressed
-- **Clicks per Second**: Configure clicking speed
+## How to use it
 
-## Installation
+### Setup
 
-1. Clone or download this repository
-2. Create a virtual environment and install dependencies:
+1. Clone or download this repository.
+2. Create a virtual environment:
 
 ```bash
-# Create virtual environment
 python -m venv venv
+```
 
-# Activate it (Linux/Mac)
+3. Activate the virtual environment.
+
+On Linux or Mac:
+```bash
 source venv/bin/activate
+```
 
-# Or on Windows
-# venv\Scripts\activate
+On Windows:
+```bash
+venv\Scripts\activate
+```
 
-# Install dependencies
+4. Install the required packages:
+
+```bash
 pip install -r requirements.txt
 ```
 
-## Usage
+### Run the program
 
-Run the application (with venv activated):
+With the virtual environment active, run:
 
 ```bash
 python autoclicker.py
 ```
 
-### Mode Instructions
+### Autoclick Mode
 
-#### Autoclick Mode
-1. Set your desired start delay and clicks per second
-2. Optionally change the hotkey by clicking the button
-3. Click "Start Autoclicking" or press the hotkey (F6)
-4. Press the hotkey again to stop
+1. Set the start delay and the clicks per second.
+2. Change the hotkey if needed. The default hotkey is F6.
+3. Click "Start Autoclicking," or press the hotkey.
+4. Press the hotkey again to stop.
 
-#### Keybind Mode
-1. Set your desired clicks per second
-2. Set the key you want to hold for clicking
-3. Click "Enable Keybind Mode"
-4. Hold the configured key to autoclick
+### Keybind Mode
 
-#### Normal Mode
-1. Set your desired clicks per second and start delay
-2. Click "Enable Normal Mode"
-3. Hold left mouse button (M1) - clicking starts after the delay
+1. Set the clicks per second.
+2. Set the key to hold. The default key is F7.
+3. Click "Enable Keybind Mode."
+4. Hold the key to click.
+
+### Normal Mode
+
+1. Set the clicks per second and the start delay.
+2. Click "Enable Normal Mode."
+3. Hold the left mouse button (M1). Clicking starts after the delay.
+
+## How it works
+
+AutoClicker uses the `pynput` library. This library controls mouse clicks and reads keyboard input. The interface uses `ttkbootstrap`. This library adds the dark theme to the standard Python GUI toolkit.
+
+Each mode runs a click loop. The loop runs on a set delay, based on the clicks-per-second value. A hotkey listener runs at the same time. The listener starts and stops the loop without blocking the interface.
 
 ## Requirements
 
-- Python 3.8+
-- pynput >= 1.7.6
-- ttkbootstrap >= 1.10.1
+- Python 3.8 or later
+- pynput 1.7.6 or later
+- ttkbootstrap 1.10.1 or later
 
 ## Notes
 
-- On Linux, you may need to run with `sudo` for mouse/keyboard control to work properly, or add yourself to the `input` group
-- The app uses a dark theme by default for comfortable use
+On Linux, mouse and keyboard control may need extra permission. Run the program with `sudo`, or add your user to the `input` group.
 
 ## License
 
-This project is licensed under the [GPL-3.0](LICENSE.md)
-GNU General Public License - see the [LICENSE.md](LICENSE.md) file for
-details.
+This project uses the GPL-3.0 license. See the [LICENSE.md](LICENSE.md) file for details.
