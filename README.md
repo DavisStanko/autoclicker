@@ -2,7 +2,9 @@
 
 AutoClicker is a Python program. It clicks the mouse for you. It has a dark-themed window. It has three click modes.
 
-![AutoClicker screenshot](demo.png)
+<p align="center">
+  <img src="demo.png" alt="AutoClicker screenshot" />
+</p>
 
 ## About
 
