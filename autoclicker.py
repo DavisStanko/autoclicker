@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# AutoClicker: a Python program that clicks the mouse for you, with three click modes.
+# Copyright (C) 2026 Davis Stanko (https://davisstanko.com)
+# License: GPL-3.0-only (see LICENSE.md).
 """
 AutoClicker - A feature-rich autoclicker with multiple modes and a modern GUI.
 
